@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Speed Tester</title>
+    <!-- Links the CSS file -->
+    <link rel="stylesheet" href="MakeUp.css"> 
+</head>
+<body>
+    <!-- Logo container -->
+    <div class="logo">REDWILD-FIRE🔥</div>
+
+    <div class="container">
+        <h1 id="main-title">
+            <span>C</span><span>o</span><span>d</span><span>i</span><span>n</span><span>g</span><span> </span>
+            <span>S</span><span>p</span><span>e</span><span>e</span><span>d</span><span> </span>
+            <span>T</span><span>e</span><span>s</span><span>t</span><span>e</span><span>r</span>
+        </h1>
+
+        <div class="test-area">
+            <p id="code-snippet" class="glowing-border">Click start to load the code...</p>
+            <textarea id="input-area" placeholder="Start typing here..." autofocus disabled></textarea>
+        </div>
+        <div class="results">
+            <p>Time: <span id="timer">0s</span></p>
+            <p>WPM: <span id="wpm">0</span></p>
+            <p>Accuracy: <span id="accuracy">0%</span></p>
+        </div>
+        <button onclick="startTest()">Start Test</button>
+        
+        <div id="leaderboard-container" class="glowing-border"></div>
+    </div>
+    
+    
+    <div class="copyright">&copy; 2025 | Khan-Tech</div>
+
+    <script src="story.js"></script>
+</body>
+</html>
